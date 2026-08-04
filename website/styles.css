@@ -294,8 +294,8 @@ h1 span {
 }
 
 .action-button-paper {
-  --resource-color: var(--ink);
-  --resource-hover-color: var(--ink-soft);
+  --resource-color: var(--blue);
+  --resource-hover-color: var(--blue-dark);
 }
 
 .action-button-dataset {
