@@ -7,8 +7,6 @@
   --line: oklch(87% 0.008 265);
   --blue: oklch(59% 0.18 255);
   --blue-dark: oklch(48% 0.17 255);
-  --resource-blue: oklch(53% 0.11 255);
-  --resource-blue-dark: oklch(47% 0.11 255);
   --yellow: oklch(85% 0.16 88);
   --red: oklch(67% 0.17 30);
   --space-xs: 0.25rem;
@@ -296,13 +294,13 @@ h1 span {
 }
 
 .action-button-paper {
-  --resource-color: var(--resource-blue);
-  --resource-hover-color: var(--resource-blue-dark);
+  --resource-color: var(--blue);
+  --resource-hover-color: var(--blue-dark);
 }
 
 .action-button-dataset {
-  --resource-color: var(--resource-blue);
-  --resource-hover-color: var(--resource-blue-dark);
+  --resource-color: var(--blue);
+  --resource-hover-color: var(--blue-dark);
 }
 
 .action-button-disabled {
