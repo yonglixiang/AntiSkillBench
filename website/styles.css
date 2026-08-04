@@ -321,9 +321,9 @@ h1 span {
 
 h2 {
   margin: 0;
-  font-size: clamp(2rem, 4vw, 3.8rem);
+  font-size: clamp(1.75rem, 3vw, 2.8rem);
   letter-spacing: -0.045em;
-  line-height: 1;
+  line-height: 1.05;
 }
 
 .benchmark-facts {
@@ -353,7 +353,7 @@ h2 {
   display: grid;
   gap: var(--space-xl);
   font-family: var(--font-reading);
-  font-size: clamp(1.05rem, 0.35vw + 0.98rem, 1.22rem);
+  font-size: 1rem;
   line-height: 1.68;
 }
 
