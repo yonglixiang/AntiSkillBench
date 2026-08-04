@@ -232,6 +232,22 @@ h1 span {
   outline-offset: 4px;
 }
 
+.action-button-secondary {
+  border-color: var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.action-button-secondary > span {
+  margin-left: var(--space-xs);
+  font-size: 1.1rem;
+}
+
+.action-button-secondary:focus-visible {
+  outline: 3px solid color-mix(in oklch, var(--ink) 18%, transparent);
+  outline-offset: 4px;
+}
+
 .action-button-disabled {
   border-color: var(--line);
   background: var(--surface-muted);
@@ -415,6 +431,12 @@ h2 {
 @media (hover: hover) {
   .action-button-primary:hover {
     background: var(--blue-dark);
+    transform: translateY(-2px);
+  }
+
+  .action-button-secondary:hover {
+    border-color: var(--ink-soft);
+    background: var(--surface-muted);
     transform: translateY(-2px);
   }
 
