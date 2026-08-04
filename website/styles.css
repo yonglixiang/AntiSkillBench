@@ -115,7 +115,7 @@ a {
   font-weight: 600;
   line-height: 1;
   transform: rotate(-3deg);
-  transition: background-color 160ms ease-out, border-color 160ms ease-out, color 160ms ease-out, transform 120ms ease-out;
+  transition: background-color 160ms ease-out, transform 120ms ease-out;
 }
 
 .brand-mark:active {
@@ -471,9 +471,7 @@ h2 {
   }
 
   .brand-mark:hover {
-    border-color: var(--blue);
-    background: var(--blue);
-    color: var(--surface);
+    background: var(--surface-blue);
   }
 }
 
