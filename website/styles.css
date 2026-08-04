@@ -184,6 +184,12 @@ h1 span {
   line-height: 1.45;
 }
 
+.author-note {
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
 .actions {
   margin-top: var(--space-md);
   display: flex;
