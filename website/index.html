@@ -3,16 +3,16 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="theme-color" content="#f1eee5">
+    <meta name="theme-color" content="#fbfaf8">
     <meta
       name="description"
-      content="AntiSkillBench is an upcoming benchmark for studying how AI agents recognize when not to use a skill."
+      content="AntiSkillBench benchmarks privacy leakage, impersonation risk, and defenses in persona skills."
     >
-    <title>AntiSkillBench — Coming Soon</title>
+    <title>AntiSkillBench — Privacy and Safety in Persona Skills</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible+Next:opsz,wght@12..72,400;12..72,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
       rel="stylesheet"
     >
     <link rel="stylesheet" href="styles.css">
@@ -20,71 +20,119 @@
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <div class="page-shell">
-      <header class="site-header" aria-label="Site header">
-        <a class="wordmark" href="./" aria-label="AntiSkillBench home">
-          <span class="wordmark-mark" aria-hidden="true">ASB</span>
-          <span>AntiSkillBench</span>
-        </a>
-        <span class="release-note">Research preview · 2026</span>
-      </header>
+    <header class="site-header" aria-label="Site header">
+      <a class="brand" href="./" aria-label="AntiSkillBench home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>AntiSkillBench</span>
+      </a>
+      <span class="header-note">Research project · 2026</span>
+    </header>
 
-      <main id="main-content" class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">A benchmark for knowing when to stop</p>
-          <h1>
-            Less action.
-            <span>Better judgment.</span>
-          </h1>
-          <p class="summary">
-            AntiSkillBench studies whether AI agents can recognize when a seemingly useful skill is
-            actually the wrong move.
+    <main id="main-content">
+      <section class="hero" aria-labelledby="paper-title">
+        <div class="hero-kicker">
+          <span class="kicker-icon" aria-hidden="true">✦</span>
+          Persona skill safety benchmark
+        </div>
+
+        <h1 id="paper-title">
+          When Agents Learn to Be You:
+          <span>Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills</span>
+        </h1>
+
+        <div class="authors" aria-label="Paper authors">
+          <p>
+            <strong>Yongli Xiang</strong><sup>1*</sup>,
+            <strong>Zhifang Zhang</strong><sup>2*</sup>,
+            <strong>Bojun Yang</strong><sup>3</sup>,
+            <strong>Ziming Hong</strong><sup>1</sup>,
+            <strong>Lei Feng</strong><sup>2</sup>,
+            <strong>Miao Xu</strong><sup>3</sup>, and
+            <strong>Tongliang Liu</strong><sup>1,4†</sup>
           </p>
-          <div class="actions">
-            <a
-              class="primary-link"
-              href="https://github.com/yonglixiang/AntiSkillBench"
-              target="_blank"
-              rel="noreferrer"
-            >
-              View on GitHub
-              <span aria-hidden="true">↗</span>
-            </a>
-            <p>Code, data, and evaluation details are coming soon.</p>
+          <p class="affiliations">
+            <span><sup>1</sup>Sydney AI Centre, The University of Sydney</span>
+            <span><sup>2</sup>University of Queensland</span>
+            <span><sup>3</sup>Southeast University</span>
+            <span><sup>4</sup>Mohamed bin Zayed University of Artificial Intelligence</span>
+          </p>
+        </div>
+
+        <div class="actions" aria-label="Project resources">
+          <button class="action-button action-button-disabled" type="button" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m8 9-3 3 3 3M16 9l3 3-3 3M14 5l-4 14"></path>
+            </svg>
+            Code
+            <span>Coming soon</span>
+          </button>
+          <a
+            class="action-button action-button-primary"
+            href="https://huggingface.co/datasets/yonglixiang/AntiDistill"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 7.5h12v9H6zM9 4.5h6M9 19.5h6M9 11h.01M12 11h.01M15 11h.01"></path>
+            </svg>
+            Hugging Face Dataset
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-sketch" aria-hidden="true">
+          <span class="sketch-orbit"></span>
+          <span class="sketch-dot sketch-dot-one"></span>
+          <span class="sketch-dot sketch-dot-two"></span>
+          <span class="sketch-line"></span>
+        </div>
+      </section>
+
+      <section class="abstract-section" aria-labelledby="abstract-title">
+        <div class="abstract-heading">
+          <p>About the work</p>
+          <h2 id="abstract-title">Abstract</h2>
+          <div class="benchmark-facts" aria-label="Benchmark summary">
+            <span><strong>7,500</strong> dialogue traces</span>
+            <span><strong>50</strong> rich profiles</span>
+            <span><strong>3</strong> frontier agents</span>
           </div>
         </div>
 
-        <aside class="specimen" aria-label="Project status">
-          <div class="specimen-topline">
-            <span>ASB / 001</span>
-            <span>STATUS</span>
-          </div>
-          <div class="status-stamp" aria-label="Status: in preparation">
-            <span class="status-dot" aria-hidden="true"></span>
-            In preparation
-          </div>
-          <dl class="project-facts">
-            <div>
-              <dt>Focus</dt>
-              <dd>Skill-use restraint</dd>
-            </div>
-            <div>
-              <dt>Format</dt>
-              <dd>Open benchmark</dd>
-            </div>
-            <div>
-              <dt>Next</dt>
-              <dd>Public release</dd>
-            </div>
-          </dl>
-          <p class="margin-note" aria-hidden="true">Do less, deliberately.</p>
-        </aside>
-      </main>
+        <div class="abstract-copy">
+          <p>
+            <em>Persona skills</em> distill personal interaction histories into portable and
+            executable artifacts for downstream agents. While enabling flexible personalization,
+            this process concentrates fragmented personal signals, amplifies their impact through
+            reuse, and challenges defenses designed for individual records or retrieval-based
+            memory.
+          </p>
+          <p>
+            To systematically investigate the safety of the persona-skill pipeline, we introduce
+            <strong>AntiSkillBench</strong>, an <em>end-to-end</em> benchmark for evaluating risks
+            and defenses across the persona-skill pipeline. It comprises: (i) a dataset of 7,500
+            persona-grounded dialogue traces, constructed from 50 behaviorally rich profiles
+            spanning diverse task scenarios; (ii) an evaluation suite that measures skill-level
+            privacy leakage and agent-level attribute disclosure and behavioral impersonation
+            across three skill-distillation strategies; and (iii) a defense evaluation covering
+            four configurations across online and post-hoc interventions, including active risk
+            suppression and passive provenance protection.
+          </p>
+          <p>
+            Experiments across three frontier agents show that persona-skill risks persist across
+            agent backbones and distillation protocols, extending from explicit attributes to
+            communication styles and personality traits. Existing defenses exhibit limited and
+            distillation-dependent effectiveness, failing to generalize across risk and
+            distillation strategies. These results highlight AntiSkillBench as a challenging
+            benchmark for developing privacy-preserving and authenticity-aware persona skills.
+          </p>
+        </div>
+      </section>
+    </main>
 
-      <footer class="site-footer">
-        <span>AntiSkillBench</span>
-        <span>An open research project</span>
-      </footer>
-    </div>
+    <footer class="site-footer">
+      <span>AntiSkillBench</span>
+      <span>* Equal contribution · † Corresponding author</span>
+    </footer>
   </body>
 </html>
