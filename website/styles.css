@@ -397,28 +397,6 @@ h2 {
   line-height: 1.05;
 }
 
-.benchmark-facts {
-  margin-top: var(--space-lg);
-  display: grid;
-  gap: var(--space-sm);
-  color: var(--ink-soft);
-  font-size: 0.85rem;
-}
-
-.benchmark-facts span {
-  padding-block: var(--space-sm);
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-sm);
-  border-bottom: 1px solid color-mix(in oklch, var(--blue) 15%, transparent);
-}
-
-.benchmark-facts strong {
-  min-width: 3.4rem;
-  color: var(--ink);
-  font-size: 1rem;
-}
-
 .abstract-copy {
   max-width: none;
   display: grid;
