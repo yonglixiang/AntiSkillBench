@@ -1,2 +1,2 @@
 # AntiSkillBench
-Coming soon.
+Project page: https://yonglixiang.github.io/AntiSkillBench
